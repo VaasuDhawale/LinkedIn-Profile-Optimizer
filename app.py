@@ -234,6 +234,35 @@ st.markdown("""
 
 # Sample Profile Quick Loader
 sample_profiles = load_sample_profiles()
+
+# Check query parameters for quick-loading test profiles
+query_test = st.query_params.get("test")
+if query_test and sample_profiles:
+    matched = next((p for p in sample_profiles if p["id"] == query_test), None)
+    if matched:
+        st.session_state["headline_input"] = matched["headline"]
+        st.session_state["about_input"] = matched["about"]
+        st.session_state["skills_input"] = matched["skills"]
+        st.session_state["role_input"] = matched["target_role"]
+        st.session_state["level_input"] = matched.get("experience_level", "Student")
+        st.session_state["goal_input"] = matched.get("career_goal", "")
+        st.session_state["tone_input"] = matched.get("tone", "Professional")
+        if "optimized_headlines" in matched and "optimized_about" in matched:
+            from src.validators import HeadlineItem
+            st.session_state["last_profile"] = ProfileInput(
+                headline=matched["headline"],
+                about=matched["about"],
+                skills=parse_skills(matched["skills"]),
+                target_role=matched["target_role"],
+                experience_level=matched.get("experience_level", "Student"),
+                career_goal=matched.get("career_goal", ""),
+                tone=matched.get("tone", "Professional"),
+            )
+            st.session_state["last_result"] = OptimizationResult(
+                headlines=[HeadlineItem(style=h["style"], text=h["text"]) for h in matched["optimized_headlines"]],
+                optimized_about=matched["optimized_about"]
+            )
+
 if sample_profiles:
     col_sample_select, col_sample_btn = st.columns([4, 1])
     with col_sample_select:
@@ -253,7 +282,47 @@ if sample_profiles:
         st.session_state["level_input"] = chosen.get("experience_level", "Student")
         st.session_state["goal_input"] = chosen.get("career_goal", "")
         st.session_state["tone_input"] = chosen.get("tone", "Professional")
+        if "optimized_headlines" in chosen and "optimized_about" in chosen:
+            from src.validators import HeadlineItem
+            st.session_state["last_profile"] = ProfileInput(
+                headline=chosen["headline"],
+                about=chosen["about"],
+                skills=parse_skills(chosen["skills"]),
+                target_role=chosen["target_role"],
+                experience_level=chosen.get("experience_level", "Student"),
+                career_goal=chosen.get("career_goal", ""),
+                tone=chosen.get("tone", "Professional"),
+            )
+            st.session_state["last_result"] = OptimizationResult(
+                headlines=[HeadlineItem(style=h["style"], text=h["text"]) for h in chosen["optimized_headlines"]],
+                optimized_about=chosen["optimized_about"]
+            )
         st.success(f"Loaded: {chosen['name']}")
+    elif "last_result" not in st.session_state and sample_profiles:
+        # Default load Test 1 on first launch for immediate evaluation
+        first = sample_profiles[0]
+        st.session_state["headline_input"] = first["headline"]
+        st.session_state["about_input"] = first["about"]
+        st.session_state["skills_input"] = first["skills"]
+        st.session_state["role_input"] = first["target_role"]
+        st.session_state["level_input"] = first.get("experience_level", "Student")
+        st.session_state["goal_input"] = first.get("career_goal", "")
+        st.session_state["tone_input"] = first.get("tone", "Professional")
+        if "optimized_headlines" in first and "optimized_about" in first:
+            from src.validators import HeadlineItem
+            st.session_state["last_profile"] = ProfileInput(
+                headline=first["headline"],
+                about=first["about"],
+                skills=parse_skills(first["skills"]),
+                target_role=first["target_role"],
+                experience_level=first.get("experience_level", "Student"),
+                career_goal=first.get("career_goal", ""),
+                tone=first.get("tone", "Professional"),
+            )
+            st.session_state["last_result"] = OptimizationResult(
+                headlines=[HeadlineItem(style=h["style"], text=h["text"]) for h in first["optimized_headlines"]],
+                optimized_about=first["optimized_about"]
+            )
 
 
 # Profile Input Form

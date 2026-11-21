@@ -7,7 +7,6 @@
 **Class:** LY AIA-7 | **Department:** Computer Science and Engineering  
 **University:** MIT ADT University, Pune  
 **GitHub Repository:** https://github.com/VaasuDhawale/LinkedIn-Profile-Optimizer  
-**Submission Deadline:** 22 November 2026, before 11:30 AM  
 
 ---
 

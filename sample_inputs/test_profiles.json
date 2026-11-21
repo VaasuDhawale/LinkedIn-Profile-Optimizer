@@ -9,7 +9,13 @@
     "target_role": "Software Engineer",
     "experience_level": "Student",
     "career_goal": "Secure an entry-level Software Development Engineer (SDE-1) role building robust backend and full-stack systems.",
-    "tone": "Professional"
+    "tone": "Professional",
+    "optimized_headlines": [
+      {"style": "Professional", "text": "Software Engineer | Python, C++ & Full-Stack Development | B.Tech CSE Student at MIT ADT University"},
+      {"style": "Skills-Focused", "text": "Aspiring Software Engineer | Data Structures & Algorithms | Python, React, SQL & Git | Scalable Web Systems"},
+      {"style": "Career-Growth", "text": "Future SDE-1 | Passionate About Backend Engineering & Problem-Solving | Building Robust Distributed Solutions"}
+    ],
+    "optimized_about": "I am a final-year Computer Science and Engineering student at MIT ADT University, dedicated to developing robust software applications and solving complex algorithmic challenges. With a solid grounding in Data Structures and Algorithms, Python, C++, and Object-Oriented Programming, I focus on building efficient, scalable backend architectures and full-stack web solutions using React and SQL.\n\nMy academic coursework and hands-on projects have honed my ability to translate technical specifications into functional, well-tested code while practicing clean version control with Git. Driven by an aspiration to contribute as a Software Development Engineer (SDE-1), I thrive in collaborative environments where performance, reliability, and code quality are paramount.\n\nI am actively seeking full-time Software Engineer opportunities where I can apply my foundational engineering toolkit to high-impact products. Let's connect to discuss engineering innovations or potential opportunities."
   },
   {
     "id": "test_02",
@@ -21,7 +27,13 @@
     "target_role": "Machine Learning Engineer",
     "experience_level": "Student",
     "career_goal": "Contribute to developing and deploying production machine learning models and computer vision pipelines.",
-    "tone": "Confident"
+    "tone": "Confident",
+    "optimized_headlines": [
+      {"style": "Professional", "text": "Machine Learning Engineer | Python, PyTorch & Deep Learning | Computer Vision & NLP Model Development"},
+      {"style": "Skills-Focused", "text": "ML Engineer | PyTorch, TensorFlow, Scikit-Learn, Pandas & NumPy | Building Predictive & Vision Pipelines"},
+      {"style": "Career-Growth", "text": "Aspiring ML Engineer | Transforming Research Models into Production-Grade AI Solutions | Computer Vision & NLP"}
+    ],
+    "optimized_about": "I am a Machine Learning Engineer and AI developer driven by the ambition to build intelligent systems that solve real-world problems. Leveraging a strong technical foundation in Python, PyTorch, TensorFlow, and Scikit-Learn, I specialize in designing and evaluating machine learning pipelines across Computer Vision and Natural Language Processing domains.\n\nThrough rigorous academic projects, I have implemented end-to-end data workflows—from exploratory data analysis and feature engineering with Pandas and NumPy to training deep neural network architectures. I maintain strict version control and collaborative development standards using Git, ensuring reproducible, maintainable machine learning experiments.\n\nAs I prepare to launch my professional career, my focus is on contributing to an agile engineering team building, fine-tuning, and deploying high-performance machine learning models at scale. If your team is innovating at the intersection of AI and practical engineering, I would welcome the opportunity to connect."
   },
   {
     "id": "test_03",
@@ -33,7 +45,13 @@
     "target_role": "Data Analyst",
     "experience_level": "Fresher",
     "career_goal": "Transform raw business metrics into actionable visual dashboards and analytical insights as a Data Analyst.",
-    "tone": "Professional"
+    "tone": "Professional",
+    "optimized_headlines": [
+      {"style": "Professional", "text": "Data Analyst | SQL Querying, Power BI & Tableau Dashboards | Business Intelligence & Statistical Analysis"},
+      {"style": "Skills-Focused", "text": "Associate Data Analyst | SQL, Python, Power BI & Advanced Excel | Transforming Raw Data into Actionable Insights"},
+      {"style": "Career-Growth", "text": "Analytical Problem Solver | Data Analyst | Empowering Strategic Decision-Making Through Data Storytelling"}
+    ],
+    "optimized_about": "I am an analytical Data Analyst dedicated to transforming complex, unstructured datasets into clear visual insights that drive strategic business decisions. With core proficiency in SQL, Power BI, Tableau, Advanced Excel, and Python data analysis, I bridge the gap between raw data metrics and executive-level clarity.\n\nMy analytical methodology centers on thorough data cleaning, rigorous statistical analysis, and interactive dashboard design. Whether crafting multi-table SQL queries to extract performance indicators or engineering intuitive Power BI visualizations, I focus on uncovering trends that optimize operational efficiency and business performance.\n\nAs a career starter, I bring curiosity, analytical discipline, and an eagerness to deliver measurable value to a forward-thinking business intelligence or data analytics team. Open to full-time Data Analyst roles and networking opportunities—feel free to reach out."
   },
   {
     "id": "test_04",
@@ -45,7 +63,13 @@
     "target_role": "Frontend Developer",
     "experience_level": "Fresher",
     "career_goal": "Deliver polished, accessible, and high-performance user interfaces in an agile frontend product engineering team.",
-    "tone": "Confident"
+    "tone": "Confident",
+    "optimized_headlines": [
+      {"style": "Professional", "text": "Frontend Developer | React, Next.js & TypeScript | Building Responsive, High-Performance Web Applications"},
+      {"style": "Skills-Focused", "text": "UI/Frontend Engineer | React.js, Next.js, Tailwind CSS & REST APIs | Modern JavaScript & Accessible Web Design"},
+      {"style": "Career-Growth", "text": "Passionate Frontend Developer | Crafting Intuitive User Experiences with React & TypeScript | Agile Product Team"}
+    ],
+    "optimized_about": "I am a frontend developer committed to crafting fast, responsive, and visually intuitive digital experiences. My technical stack centers on modern web technologies including React, Next.js, TypeScript, JavaScript, and Tailwind CSS, coupled with semantically structured HTML5 and CSS3.\n\nI specialize in integrating RESTful APIs into dynamic single-page applications, ensuring optimal render performance, state management, and cross-browser accessibility. Through disciplined Git workflows and component-driven architecture, I write modular, clean, and maintainable code that prioritizes user engagement and seamless interface interactions.\n\nI am actively seeking an entry-level Frontend Developer role where I can collaborate with cross-functional product designers and backend engineers to build scalable, polished web interfaces. If you are building modern web applications and looking for a passionate frontend contributor, let's connect!"
   },
   {
     "id": "test_05",
@@ -57,6 +81,12 @@
     "target_role": "DevOps Engineer",
     "experience_level": "Experienced Professional",
     "career_goal": "Design resilient cloud infrastructure and automate CI/CD release pipelines as a DevOps Engineer.",
-    "tone": "Concise"
+    "tone": "Concise",
+    "optimized_headlines": [
+      {"style": "Professional", "text": "DevOps Engineer | AWS, Kubernetes, Docker & Terraform | Automating Resilient Cloud Infrastructure & CI/CD"},
+      {"style": "Skills-Focused", "text": "Cloud & DevOps Specialist | Linux Systems, Docker Containers, Kubernetes Orchestration & Bash Automation"},
+      {"style": "Career-Growth", "text": "Infrastructure to DevOps Engineer | Bridging Systems Administration & Automated Cloud Engineering | CI/CD Pipelines"}
+    ],
+    "optimized_about": "I am an IT Infrastructure specialist transitioning into DevOps Engineering, combining 3 years of hands-on Linux system administration with modern cloud infrastructure automation. My expertise spans cloud architecture on AWS, container orchestration with Docker and Kubernetes, and Infrastructure as Code using Terraform.\n\nHaving managed mission-critical server environments and enterprise networks, I understand the vital importance of high availability, security hardening, and operational resilience. I leverage Bash scripting and Python to automate routine workflows, and I design automated continuous integration and continuous deployment (CI/CD) pipelines to accelerate delivery cycles while eliminating manual operational bottlenecks.\n\nMy career objective is to join an engineering organization as a DevOps Engineer, where I can design immutable cloud environments, streamline build-and-release workflows, and champion Site Reliability best practices. Connect with me to discuss cloud transformation, infrastructure automation, or DevOps engineering roles."
   }
 ]

@@ -132,7 +132,7 @@ def build_two_page_report():
         ],
         [
             Paragraph("<b>GitHub Repo:</b> https://github.com/VaasuDhawale/LinkedIn-Profile-Optimizer", meta_table_style),
-            Paragraph("<b>Submission Deadline:</b> 22 November 2026, 11:30 AM", meta_table_style),
+            Paragraph("<b>Academic Year:</b> 2026–2027 | <b>University:</b> MIT ADT University", meta_table_style),
         ]
     ]
     t_meta = Table(meta_data, colWidths=[280, 255])
