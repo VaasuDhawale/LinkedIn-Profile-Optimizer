@@ -1,10 +1,8 @@
 # LinkedIn Profile Optimizer — Comprehensive Viva Voce Preparation Guide
 
 **Course:** Generative AI / Large Language Models (Mini-Project)  
-**Problem Statement:** 43 — LinkedIn Profile Optimizer  
-**Student Name:** Pranav Dhawale | **Roll No:** 43 | **Enrollment:** ADT23SOCB0740  
-**Class:** LY AIA-7 | **Department:** Computer Science and Engineering  
-**University:** MIT ADT University, Pune  
+**Problem Statement:** #43 — LinkedIn Profile Optimizer  
+**Project Repository:** https://github.com/VaasuDhawale/LinkedIn-Profile-Optimizer  
 
 ---
 

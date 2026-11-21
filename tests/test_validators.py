@@ -32,7 +32,7 @@ def test_parse_skills_empty():
 
 def test_validate_profile_input_valid():
     is_valid, errors, obj = validate_profile_input(
-        headline="Final Year CSE Student at MIT ADT",
+        headline="Final Year Computer Science Engineering Student",
         about="Passionate software engineering student with academic project experience.",
         skills_raw="Python, Django, PostgreSQL, Docker",
         target_role="Software Engineer",

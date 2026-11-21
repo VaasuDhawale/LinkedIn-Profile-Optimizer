@@ -114,25 +114,25 @@ def build_two_page_report():
     # ========================================================
 
     # 1. Header Banner
-    story.append(Paragraph("MIT ADT UNIVERSITY, PUNE — DEPARTMENT OF CSE", sub_title_style))
+    story.append(Paragraph("DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING", sub_title_style))
     story.append(Spacer(1, 2))
     story.append(Paragraph("LAB PROCEDURE REPORT: LINKEDIN PROFILE OPTIMIZER", title_style))
-    story.append(Paragraph("Final Year Generative AI / LLM Mini-Project Examination", sub_title_style))
+    story.append(Paragraph("Generative AI / Large Language Models Mini-Project", sub_title_style))
     story.append(Spacer(1, 4))
 
     # Student & Project Metadata Box
     meta_data = [
         [
             Paragraph("<b>Problem Statement:</b> #43 — LinkedIn Profile Optimizer", meta_table_style),
-            Paragraph("<b>Student Name:</b> Pranav Dhawale", meta_table_style),
+            Paragraph("<b>Domain:</b> Generative AI / Large Language Models", meta_table_style),
         ],
         [
-            Paragraph("<b>Class & Div:</b> LY AIA-7 | B.Tech CSE", meta_table_style),
-            Paragraph("<b>Roll No:</b> 43 | <b>Enrollment:</b> ADT23SOCB0740", meta_table_style),
+            Paragraph("<b>Core Framework:</b> Google Gemini API + Streamlit SaaS UI", meta_table_style),
+            Paragraph("<b>Validation Engine:</b> Pydantic v2 Schema Enforcement", meta_table_style),
         ],
         [
             Paragraph("<b>GitHub Repo:</b> https://github.com/VaasuDhawale/LinkedIn-Profile-Optimizer", meta_table_style),
-            Paragraph("<b>Academic Year:</b> 2026–2027 | <b>University:</b> MIT ADT University", meta_table_style),
+            Paragraph("<b>Academic Year:</b> 2026–2027", meta_table_style),
         ]
     ]
     t_meta = Table(meta_data, colWidths=[280, 255])
@@ -290,7 +290,7 @@ def build_two_page_report():
         ],
         [
             Paragraph("<b>Test 1: CS Student</b><br/>Role: Software Engineer<br/>Tone: Professional", table_cell_style),
-            Paragraph("<b>H:</b> Student at MIT ADT | Looking for tech jobs (54 chars)<br/><b>A:</b> 48 words (weak, informal)", table_cell_style),
+            Paragraph("<b>H:</b> Computer Science Student | Looking for tech opportunities (58 chars)<br/><b>A:</b> 48 words (weak, informal)", table_cell_style),
             Paragraph("<b>H1:</b> Software Engineer | Python, C++ & Full-Stack Development (74 chars)<br/><b>A:</b> 168 words (clear hook, DSA/C++/SQL highlights, role alignment)", table_cell_style),
             Paragraph("<b>PASSED</b><br/>Zero hallucination<br/>H &lt;= 220 chars", table_cell_style)
         ],
@@ -362,8 +362,8 @@ def build_two_page_report():
     # Academic Sign-off Footer
     sign_data = [
         [
-            Paragraph("<b>Student Signature:</b> ___________________________<br/><b>Pranav Dhawale</b> (Roll: 43 | ADT23SOCB0740)", meta_table_style),
-            Paragraph("<b>Faculty Evaluator Signature:</b> ___________________________<br/>Department of CSE, MIT ADT University, Pune", meta_table_style),
+            Paragraph("<b>Candidate Signature:</b> ___________________________<br/>Project: LinkedIn Profile Optimizer (PS 43)", meta_table_style),
+            Paragraph("<b>Faculty Evaluator Signature:</b> ___________________________<br/>Department of Computer Science and Engineering", meta_table_style),
         ]
     ]
     t_sign = Table(sign_data, colWidths=[270, 265])

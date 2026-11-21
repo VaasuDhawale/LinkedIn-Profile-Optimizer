@@ -3,19 +3,19 @@
     "id": "test_01",
     "name": "Test 1: Computer Science Student -> Software Engineer",
     "description": "Final-year B.Tech CSE student seeking full-time Software Engineer roles.",
-    "headline": "Student at MIT ADT University | Looking for opportunities in tech",
-    "about": "Hi, I am a final-year Computer Science and Engineering student at MIT ADT University. I like coding and problem-solving. I know Python, C++, Data Structures, Algorithms, and some web development. I have built a few academic projects and I am eager to start my career in a good company as a software developer.",
+    "headline": "Final-Year Computer Science Student | Looking for opportunities in tech",
+    "about": "Hi, I am a final-year Computer Science and Engineering student. I like coding and problem-solving. I know Python, C++, Data Structures, Algorithms, and some web development. I have built a few academic projects and I am eager to start my career in a good company as a software developer.",
     "skills": "Python, C++, Data Structures & Algorithms, React, SQL, Git, OOP",
     "target_role": "Software Engineer",
     "experience_level": "Student",
     "career_goal": "Secure an entry-level Software Development Engineer (SDE-1) role building robust backend and full-stack systems.",
     "tone": "Professional",
     "optimized_headlines": [
-      {"style": "Professional", "text": "Software Engineer | Python, C++ & Full-Stack Development | B.Tech CSE Student at MIT ADT University"},
+      {"style": "Professional", "text": "Software Engineer | Python, C++ & Full-Stack Development | B.Tech CSE Candidate"},
       {"style": "Skills-Focused", "text": "Aspiring Software Engineer | Data Structures & Algorithms | Python, React, SQL & Git | Scalable Web Systems"},
       {"style": "Career-Growth", "text": "Future SDE-1 | Passionate About Backend Engineering & Problem-Solving | Building Robust Distributed Solutions"}
     ],
-    "optimized_about": "I am a final-year Computer Science and Engineering student at MIT ADT University, dedicated to developing robust software applications and solving complex algorithmic challenges. With a solid grounding in Data Structures and Algorithms, Python, C++, and Object-Oriented Programming, I focus on building efficient, scalable backend architectures and full-stack web solutions using React and SQL.\n\nMy academic coursework and hands-on projects have honed my ability to translate technical specifications into functional, well-tested code while practicing clean version control with Git. Driven by an aspiration to contribute as a Software Development Engineer (SDE-1), I thrive in collaborative environments where performance, reliability, and code quality are paramount.\n\nI am actively seeking full-time Software Engineer opportunities where I can apply my foundational engineering toolkit to high-impact products. Let's connect to discuss engineering innovations or potential opportunities."
+    "optimized_about": "I am a final-year Computer Science and Engineering student dedicated to developing robust software applications and solving complex algorithmic challenges. With a solid grounding in Data Structures and Algorithms, Python, C++, and Object-Oriented Programming, I focus on building efficient, scalable backend architectures and full-stack web solutions using React and SQL.\n\nMy academic coursework and hands-on projects have honed my ability to translate technical specifications into functional, well-tested code while practicing clean version control with Git. Driven by an aspiration to contribute as a Software Development Engineer (SDE-1), I thrive in collaborative environments where performance, reliability, and code quality are paramount.\n\nI am actively seeking full-time Software Engineer opportunities where I can apply my foundational engineering toolkit to high-impact products. Let's connect to discuss engineering innovations or potential opportunities."
   },
   {
     "id": "test_02",

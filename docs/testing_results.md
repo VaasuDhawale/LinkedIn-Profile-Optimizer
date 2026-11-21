@@ -1,9 +1,8 @@
 # LinkedIn Profile Optimizer — Comprehensive Testing Results
 
-**Problem Statement:** 43  
-**Project:** LinkedIn Profile Optimizer  
-**Student:** Pranav Dhawale | **Roll No:** 43 | **Enrollment:** ADT23SOCB0740  
-**Class:** LY AIA-7 | **Institution:** MIT ADT University, Pune  
+**Problem Statement:** 43 — LinkedIn Profile Optimizer  
+**Domain:** Generative AI / Large Language Models (LLMs)  
+**GitHub Repository:** https://github.com/VaasuDhawale/LinkedIn-Profile-Optimizer  
 **Test Suite:** Automated `pytest` (22 Unit & Integration Tests) + 5 Domain Test Cases  
 
 ---
@@ -31,7 +30,7 @@ Below are the detailed inputs, outputs, and validation metrics for the five test
 
 ### Test Case 1: Computer Science Student -> Software Engineer
 - **Category:** Final-year undergraduate targeting entry-level SDE role
-- **Input Headline:** `Student at MIT ADT University | Looking for opportunities in tech` (63 chars)
+- **Input Headline:** `Final-Year Computer Science Student | Looking for opportunities in tech` (69 chars)
 - **Input Skills:** `Python, C++, Data Structures & Algorithms, React, SQL, Git, OOP`
 - **Target Role:** `Software Engineer`
 - **Experience Level:** `Student` | **Tone:** `Professional`
@@ -39,8 +38,8 @@ Below are the detailed inputs, outputs, and validation metrics for the five test
 
 #### Generated Outputs:
 1. **Option 1 (Professional):**  
-   `Software Engineer | Python, C++ & Full-Stack Development | B.Tech CSE Student at MIT ADT University`  
-   *Length:* 97 / 220 characters
+   `Software Engineer | Python, C++ & Full-Stack Development | B.Tech CSE Candidate`  
+   *Length:* 79 / 220 characters
 2. **Option 2 (Skills-Focused):**  
    `Aspiring Software Engineer | Data Structures & Algorithms | Python, React, SQL & Git | Scalable Web Systems`  
    *Length:* 107 / 220 characters
@@ -49,7 +48,7 @@ Below are the detailed inputs, outputs, and validation metrics for the five test
    *Length:* 110 / 220 characters
 
 #### Rewritten About Section (168 words):
-> "I am a final-year Computer Science and Engineering student at MIT ADT University, dedicated to developing robust software applications and solving complex algorithmic challenges. With a solid grounding in Data Structures and Algorithms, Python, C++, and Object-Oriented Programming, I focus on building efficient, scalable backend architectures and full-stack web solutions using React and SQL.
+> "I am a final-year Computer Science and Engineering student dedicated to developing robust software applications and solving complex algorithmic challenges. With a solid grounding in Data Structures and Algorithms, Python, C++, and Object-Oriented Programming, I focus on building efficient, scalable backend architectures and full-stack web solutions using React and SQL.
 >
 > My academic coursework and hands-on projects have honed my ability to translate technical specifications into functional, well-tested code while practicing clean version control with Git. Driven by an aspiration to contribute as a Software Development Engineer (SDE-1), I thrive in collaborative environments where performance, reliability, and code quality are paramount.
 >

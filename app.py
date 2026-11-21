@@ -1,6 +1,6 @@
 """
 app.py - Streamlit Frontend for LinkedIn Profile Optimizer (Problem Statement 43).
-Student: Pranav Dhawale (Roll No: 43) | LY AIA-7 | MIT ADT University, Pune.
+Generative AI / LLM Project powered by Google Gemini 2.5 Flash.
 """
 
 import os
@@ -210,15 +210,13 @@ with st.sidebar:
         st.caption("Provide an API key in `.env` or input it above to enable real LLM generation.")
 
     st.markdown("---")
-    st.subheader("🎓 Academic Information")
+    st.subheader("📌 Project Information")
     st.markdown("""
-    - **Student:** Pranav Dhawale
-    - **Roll No:** 43
-    - **Enrollment:** ADT23SOCB0740
-    - **Class:** LY AIA-7
-    - **University:** MIT ADT University, Pune
-    - **Problem Statement:** 43
     - **Project:** LinkedIn Profile Optimizer
+    - **Problem Statement:** #43
+    - **Domain:** Generative AI / LLMs
+    - **Model:** Gemini 2.5 Flash
+    - **Framework:** Streamlit + Pydantic v2
     """)
     st.markdown("[🔗 GitHub Repository](https://github.com/VaasuDhawale/LinkedIn-Profile-Optimizer)")
 
@@ -359,7 +357,7 @@ with st.container():
     with col2:
         about_val = st.text_area(
             "Current About Section *",
-            value=st.session_state.get("about_input", "I am a final-year B.Tech CSE student at MIT ADT University. I enjoy coding in Python and building web applications. Looking for a full-time software developer role where I can apply my skills."),
+            value=st.session_state.get("about_input", "I am a final-year Computer Science student. I enjoy coding in Python and building web applications. Looking for a full-time software developer role where I can apply my skills."),
             height=148,
             help="Your current profile summary or bio (10 - 4000 characters)",
             max_chars=4000,
@@ -525,8 +523,8 @@ if "last_result" in st.session_state and "last_profile" in st.session_state:
 # Footer
 st.markdown("""
 <div class="app-footer">
-    <p><strong>LinkedIn Profile Optimizer</strong> | Final Year Generative AI Mini-Project (PS 43)</p>
-    <p>Student: <strong>Pranav Dhawale</strong> (Roll: 43 | ADT23SOCB0740) | Class: LY AIA-7 | MIT ADT University, Pune</p>
+    <p><strong>LinkedIn Profile Optimizer</strong> | Generative AI Mini-Project (PS 43)</p>
+    <p>Problem Statement: <em>"Student profiles are weak. Rewrite the headline and About section based on skills and career goals."</em></p>
     <p>🔒 <em>Privacy Notice: Profile inputs are processed securely in real-time via Google Gemini API and are never persisted to a database.</em></p>
 </div>
 """, unsafe_allow_html=True)

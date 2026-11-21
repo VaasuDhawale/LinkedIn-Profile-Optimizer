@@ -91,10 +91,9 @@ def generate_download_text(original: ProfileInput, optimized: OptimizationResult
         original.about.strip(),
         "",
         divider,
-        "ACADEMIC PROJECT DETAILS",
+        "PROJECT INFORMATION",
         "Project: LinkedIn Profile Optimizer (Problem Statement 43)",
-        "Student: Pranav Dhawale | Roll No: 43 | Enrollment: ADT23SOCB0740",
-        "Class: LY AIA-7 | MIT ADT University, Pune",
+        "Domain: Generative AI / Large Language Models",
         "GitHub: https://github.com/VaasuDhawale/LinkedIn-Profile-Optimizer",
         divider,
     ])

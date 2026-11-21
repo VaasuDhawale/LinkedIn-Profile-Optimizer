@@ -1,11 +1,8 @@
 # Procedure Report: LinkedIn Profile Optimizer
 
-**Academic Evaluation:** Final Year Generative AI / LLM Mini-Project  
-**Problem Statement Number:** 43  
 **Project Title:** LinkedIn Profile Optimizer  
-**Student Name:** Pranav Dhawale | **Roll Number:** 43 | **Enrollment Number:** ADT23SOCB0740  
-**Class:** LY AIA-7 | **Department:** Computer Science and Engineering  
-**University:** MIT ADT University, Pune  
+**Problem Statement Number:** 43  
+**Domain:** Generative AI / Large Language Models (Mini-Project)  
 **GitHub Repository:** https://github.com/VaasuDhawale/LinkedIn-Profile-Optimizer  
 
 ---
@@ -64,7 +61,7 @@ During initial prototyping, the model frequently invented hypothetical work metr
 
 | Profile / Target Role | Metric | Before Optimization | After Optimization (Gemini 2.5 Flash) |
 | :--- | :--- | :--- | :--- |
-| **CS Student → Software Engineer** | Headline | `Student at MIT ADT University | Looking for tech jobs` (54 chars) | **Option 1:** `Software Engineer \| Python, C++ & Full-Stack Development \| B.Tech CSE Student` (80 chars)<br>**Option 2:** `Aspiring Software Engineer \| Data Structures & Algorithms \| Python, React, SQL` (80 chars)<br>**Option 3:** `Future SDE-1 \| Passionate About Backend Engineering & Problem-Solving` (68 chars) |
+| **CS Student → Software Engineer** | Headline | `Computer Science Student | Looking for tech opportunities` (58 chars) | **Option 1:** `Software Engineer \| Python, C++ & Full-Stack Development \| B.Tech CSE Candidate` (79 chars)<br>**Option 2:** `Aspiring Software Engineer \| Data Structures & Algorithms \| Python, React, SQL` (80 chars)<br>**Option 3:** `Future SDE-1 \| Passionate About Backend Engineering & Problem-Solving` (68 chars) |
 | | About Section | 48 words (weak, informal) | 168 words (compelling narrative hook, authentic skills, clear target role alignment) |
 | **Fresher → Data Analyst** | Headline | `Recent Graduate interested in Data \| Open to Work` (49 chars) | `Data Analyst \| SQL Querying, Power BI & Tableau Dashboards \| Business Intelligence` (83 chars) |
 | | About Section | 37 words (vague) | 162 words (action-oriented, structured, highlighting SQL and visualization skills) |

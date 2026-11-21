@@ -17,7 +17,7 @@ from src.llm_service import (
 @pytest.fixture
 def sample_profile():
     return ProfileInput(
-        headline="Student at MIT ADT University",
+        headline="Computer Science Student",
         about="Final year CSE student who loves coding in Python and building web apps.",
         skills=["Python", "C++", "DSA", "SQL"],
         target_role="Software Engineer",
@@ -31,7 +31,7 @@ def test_prompt_generation(sample_profile):
     prompt = build_user_prompt(sample_profile)
     assert "[Target Role]: Software Engineer" in prompt
     assert "Python, C++, DSA, SQL" in prompt
-    assert "Student at MIT ADT University" in prompt
+    assert "Computer Science Student" in prompt
     assert "Build reliable backend systems." in prompt
     assert "Do NOT invent" in prompt
     assert "ANTI-HALLUCINATION" in SYSTEM_INSTRUCTION.upper()
@@ -116,7 +116,7 @@ def test_mock_successful_optimization(mock_client_class, sample_profile):
         {"style": "Skills-Focused", "text": "Core Developer | Python, C++, DSA & SQL Systems"},
         {"style": "Career-Growth", "text": "Aspiring Software Engineer | Dedicated to Scalable Architecture"}
       ],
-      "optimized_about": "Final-year Computer Science and Engineering student at MIT ADT University with a strong academic foundation in Python, C++, Data Structures, and SQL. Actively developing backend software systems and seeking an entry-level Software Engineer opportunity."
+      "optimized_about": "Final-year Computer Science and Engineering student with a strong academic foundation in Python, C++, Data Structures, and SQL. Actively developing backend software systems and seeking an entry-level Software Engineer opportunity."
     }
     """
     mock_client.models.generate_content.return_value = mock_response
@@ -126,4 +126,4 @@ def test_mock_successful_optimization(mock_client_class, sample_profile):
 
     assert len(result.headlines) == 3
     assert result.headlines[0].style == "Professional"
-    assert "MIT ADT University" in result.optimized_about
+    assert "Computer Science" in result.optimized_about

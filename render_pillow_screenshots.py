@@ -12,16 +12,16 @@ TESTS = [
         "id": "test_01",
         "title": "Test 1: Computer Science Student -> Software Engineer",
         "target": "Software Engineer",
-        "headline_in": "Student at MIT ADT University | Looking for opportunities in tech",
-        "about_in": "Hi, I am a final-year Computer Science and Engineering student at MIT ADT University. I like coding and problem-solving. I know Python, C++, Data Structures, Algorithms, and some web development. I have built a few academic projects and I am eager to start my career in a good company as a software developer.",
+        "headline_in": "Computer Science Student | Looking for opportunities in tech",
+        "about_in": "Hi, I am a final-year Computer Science and Engineering student. I like coding and problem-solving. I know Python, C++, Data Structures, Algorithms, and some web development. I have built a few academic projects and I am eager to start my career in a good company as a software developer.",
         "skills": ["Python", "C++", "Data Structures & Algorithms", "React", "SQL", "Git", "OOP"],
         "headlines_out": [
-            ("Professional", "Software Engineer | Python, C++ & Full-Stack Development | B.Tech CSE Student at MIT ADT University", 97),
+            ("Professional", "Software Engineer | Python, C++ & Full-Stack Development | B.Tech CSE Candidate", 82),
             ("Skills-Focused", "Aspiring Software Engineer | Data Structures & Algorithms | Python, React, SQL & Git | Scalable Web Systems", 107),
             ("Career-Growth", "Future SDE-1 | Passionate About Backend Engineering & Problem-Solving | Building Robust Distributed Solutions", 110),
         ],
         "about_out": (
-            "I am a final-year Computer Science and Engineering student at MIT ADT University, dedicated to developing "
+            "I am a final-year Computer Science and Engineering student dedicated to developing "
             "robust software applications and solving complex algorithmic challenges. With a solid grounding in Data Structures "
             "and Algorithms, Python, C++, and Object-Oriented Programming, I focus on building efficient, scalable backend "
             "architectures and full-stack web solutions using React and SQL.\n\n"
@@ -167,16 +167,16 @@ def render_screenshot(t, output_path):
     draw.rounded_rectangle([20, 172, 230, 198], radius=4, fill="#F1F5F9", outline="#CBD5E1")
     draw.text((30, 178), "gemini-2.5-flash", fill="#1E293B")
 
-    draw.text((20, 215), "ACADEMIC INFORMATION", fill="#0A66C2")
+    draw.text((20, 215), "PROJECT INFORMATION", fill="#0A66C2")
     draw.line([20, 232, 240, 232], fill="#E2E8F0", width=1)
     
     academic_info = [
-        "Student: Pranav Dhawale",
-        "Roll No: 43",
-        "Enrollment: ADT23SOCB0740",
-        "Class: LY AIA-7 | CSE",
-        "MIT ADT University, Pune",
-        "Problem Statement: 43"
+        "Project: Profile Optimizer",
+        "Problem Statement: 43",
+        "Domain: Generative AI / LLMs",
+        "Model: Gemini 2.5 Flash",
+        "Frontend: Streamlit SaaS UI",
+        "Validation: Pydantic v2"
     ]
     y_acad = 244
     for line in academic_info:
@@ -259,7 +259,7 @@ def render_screenshot(t, output_path):
 
     # Bottom Footer Strip
     draw.rectangle([0, 845, width, height], fill="#F1F5F9", outline="#E2E8F0")
-    draw.text((280, 856), "LinkedIn Profile Optimizer | Mini-Project PS43 | Student: Pranav Dhawale (Roll 43, ADT23SOCB0740) | MIT ADT University", fill="#64748B")
+    draw.text((280, 856), "LinkedIn Profile Optimizer | Generative AI Mini-Project (PS 43) | Powered by Google Gemini 2.5 Flash", fill="#64748B")
 
     img.save(output_path, "PNG")
     print(f"Generated screenshot: {output_path} ({os.path.getsize(output_path)} bytes)")

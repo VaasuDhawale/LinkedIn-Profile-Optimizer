@@ -24,18 +24,15 @@
 
 ---
 
-## 🎓 2. Student & Academic Information
+## 🎓 2. Project Information
 
 | Field | Details |
 | :--- | :--- |
-| **Student Name** | Pranav Dhawale |
-| **Roll Number** | 43 |
-| **Enrollment Number** | ADT23SOCB0740 |
-| **Class & Division** | LY AIA-7 |
-| **Department** | Computer Science and Engineering |
-| **Institution** | MIT ADT University, Pune |
-| **Problem Statement** | #43 — LinkedIn Profile Optimizer |
-| **Submission Deadline** | 22 November 2026, before 11:30 AM |
+| **Project Title** | LinkedIn Profile Optimizer |
+| **Problem Statement** | #43 — Rewrite headline and About section based on skills and career goals |
+| **Domain** | Generative AI / Large Language Models (LLMs) |
+| **Target Audience** | Students, Freshers, and Transitioning Professionals |
+| **Core Architecture** | Google Gemini API (`google-genai` SDK) + Streamlit UI + Pydantic v2 |
 | **GitHub Repository** | [https://github.com/VaasuDhawale/LinkedIn-Profile-Optimizer](https://github.com/VaasuDhawale/LinkedIn-Profile-Optimizer) |
 
 ---
@@ -226,7 +223,7 @@ tests/test_validators.py::test_validate_optimization_result_empty_about PASSED [
 
 | Test # | Target Role | Category | Before Headline | After Headline (Option 1) | Verification |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **01** | Software Engineer | CS Undergrad | `Student at MIT ADT University` | `Software Engineer \| Python, C++ & Full-Stack Development` | **PASSED** (0 hallucinations) |
+| **01** | Software Engineer | CS Undergrad | `Computer Science Student \| Looking for tech opportunities` | `Software Engineer \| Python, C++ & Full-Stack Development` | **PASSED** (0 hallucinations) |
 | **02** | ML Engineer | AI/ML Student | `AI/ML Enthusiast \| Student` | `Machine Learning Engineer \| Python, PyTorch & Deep Learning` | **PASSED** (0 hallucinations) |
 | **03** | Data Analyst | Fresher | `Recent Graduate \| Open to Work`| `Data Analyst \| SQL Querying, Power BI & Tableau Dashboards` | **PASSED** (0 hallucinations) |
 | **04** | Frontend Dev | Web Dev | `Frontend Dev \| Seeking Role` | `Frontend Developer \| React, Next.js & TypeScript` | **PASSED** (0 hallucinations) |

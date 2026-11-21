@@ -35,7 +35,7 @@ def test_compute_profile_metrics():
 
 def test_generate_download_text():
     original = ProfileInput(
-        headline="Student at MIT ADT",
+        headline="Computer Science Student",
         about="Interested in software development roles.",
         skills=["Python", "React", "Docker"],
         target_role="Software Engineer",
@@ -58,6 +58,5 @@ def test_generate_download_text():
     assert "SECTION 1: OPTIMIZED LINKEDIN HEADLINES" in download_content
     assert "SECTION 2: REWRITTEN ABOUT SECTION" in download_content
     assert "SECTION 3: ORIGINAL PROFILE (BEFORE OPTIMIZATION)" in download_content
-    assert "Pranav Dhawale" in download_content
-    assert "ADT23SOCB0740" in download_content
+    assert "Problem Statement 43" in download_content
     assert "https://github.com/VaasuDhawale/LinkedIn-Profile-Optimizer" in download_content
