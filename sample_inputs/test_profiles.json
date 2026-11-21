@@ -1,0 +1,62 @@
+[
+  {
+    "id": "test_01",
+    "name": "Test 1: Computer Science Student -> Software Engineer",
+    "description": "Final-year B.Tech CSE student seeking full-time Software Engineer roles.",
+    "headline": "Student at MIT ADT University | Looking for opportunities in tech",
+    "about": "Hi, I am a final-year Computer Science and Engineering student at MIT ADT University. I like coding and problem-solving. I know Python, C++, Data Structures, Algorithms, and some web development. I have built a few academic projects and I am eager to start my career in a good company as a software developer.",
+    "skills": "Python, C++, Data Structures & Algorithms, React, SQL, Git, OOP",
+    "target_role": "Software Engineer",
+    "experience_level": "Student",
+    "career_goal": "Secure an entry-level Software Development Engineer (SDE-1) role building robust backend and full-stack systems.",
+    "tone": "Professional"
+  },
+  {
+    "id": "test_02",
+    "name": "Test 2: ML Enthusiast Student -> Machine Learning Engineer",
+    "description": "AI & ML student with hands-on coursework targeting an Associate ML Engineer role.",
+    "headline": "AI/ML Enthusiast | Python Developer | Student",
+    "about": "Passionate about Artificial Intelligence and Machine Learning. Done coursework in Deep Learning, Computer Vision, and NLP. Have worked with Python, Scikit-Learn, PyTorch, and TensorFlow on university mini-projects. Want to work in an innovative AI team.",
+    "skills": "Python, PyTorch, TensorFlow, Scikit-Learn, Pandas, NumPy, Computer Vision, NLP, Git",
+    "target_role": "Machine Learning Engineer",
+    "experience_level": "Student",
+    "career_goal": "Contribute to developing and deploying production machine learning models and computer vision pipelines.",
+    "tone": "Confident"
+  },
+  {
+    "id": "test_03",
+    "name": "Test 3: Fresher Graduate -> Data Analyst",
+    "description": "Recent graduate with strong analytical and business intelligence toolkit.",
+    "headline": "Recent Graduate interested in Data Analytics | Open to Work",
+    "about": "Graduate with keen interest in analyzing data and numbers. Skilled in SQL queries, Power BI dashboards, Excel modeling, and exploratory data analysis using Python. Looking forward to helping organizations make data-informed business decisions.",
+    "skills": "SQL, Power BI, Python, Advanced Excel, Tableau, Data Cleaning, Statistical Analysis",
+    "target_role": "Data Analyst",
+    "experience_level": "Fresher",
+    "career_goal": "Transform raw business metrics into actionable visual dashboards and analytical insights as a Data Analyst.",
+    "tone": "Professional"
+  },
+  {
+    "id": "test_04",
+    "name": "Test 4: Web Developer -> Frontend Developer",
+    "description": "Self-taught and academic frontend builder targeting modern UI engineering roles.",
+    "headline": "Frontend Dev | HTML, CSS, JavaScript | Seeking Junior Role",
+    "about": "I build responsive websites. Familiar with JavaScript, TypeScript, React.js, and modern CSS frameworks like Tailwind CSS. Have integrated REST APIs and focused on creating clean, intuitive user interfaces for web applications.",
+    "skills": "JavaScript, TypeScript, React, Next.js, Tailwind CSS, HTML5, CSS3, REST APIs, Git",
+    "target_role": "Frontend Developer",
+    "experience_level": "Fresher",
+    "career_goal": "Deliver polished, accessible, and high-performance user interfaces in an agile frontend product engineering team.",
+    "tone": "Confident"
+  },
+  {
+    "id": "test_05",
+    "name": "Test 5: Systems Admin -> Cloud / DevOps Engineer",
+    "description": "Experienced IT Systems Administrator transitioning into modern Cloud and DevOps engineering.",
+    "headline": "Systems Administrator | IT Infrastructure & Linux Support",
+    "about": "Experienced IT Administrator with 3 years managing Linux servers, virtualization, and enterprise network setups. Actively upskilling in Cloud Architecture, Containerization, and Infrastructure as Code to transition into DevOps and Site Reliability Engineering.",
+    "skills": "Linux, AWS, Docker, Kubernetes, Terraform, Bash Scripting, CI/CD, Git, Python",
+    "target_role": "DevOps Engineer",
+    "experience_level": "Experienced Professional",
+    "career_goal": "Design resilient cloud infrastructure and automate CI/CD release pipelines as a DevOps Engineer.",
+    "tone": "Concise"
+  }
+]
